@@ -1,50 +1,26 @@
 public class OOPSBannerApp {
+
     public static void main(String[] args) {
 
-        String O1[] = {
-                "  *****  ",
-                " *     * ",
-                "*       *",
-                "*       *",
-                "*       *",
-                " *     * ",
-                "  *****  "
-        };
+        System.out.println(String.join(" ",
+                " ***  ", "  ", " ***  ", "  ", "***** ", "  ", " **** "));
 
-        String O2[] = {
-                "  *****  ",
-                " *     * ",
-                "*       *",
-                "*       *",
-                "*       *",
-                " *     * ",
-                "  *****  "
-        };
+        System.out.println(String.join(" ",
+                "*   * ", "  ", "*   * ", "  ", "*    *", "  ", "*     "));
 
-        String P[] = {
-                "*******  ",
-                "*      * ",
-                "*      * ",
-                "*******  ",
-                "*        ",
-                "*        ",
-                "*        "
-        };
+        System.out.println(String.join(" ",
+                "*   * ", "  ", "*   * ", "  ", "*    *", "  ", "*     "));
 
-        String S[] = {
-                "  ****** ",
-                " *       ",
-                " *       ",
-                "  *****  ",
-                "       * ",
-                "       * ",
-                " ******  "
-        };
+        System.out.println(String.join(" ",
+                "*   * ", "  ", "*   * ", "  ", "***** ", "  ", " ***  "));
 
-        // Printing line by line
-        for (int i = 0; i < 7; i++) {
-            String line = O1[i] + "  " + O2[i] + "  " + P[i] + "  " + S[i];
-            System.out.println(line);
-        }
+        System.out.println(String.join(" ",
+                "*   * ", "  ", "*   * ", "  ", "*     ", "  ", "    * "));
+
+        System.out.println(String.join(" ",
+                "*   * ", "  ", "*   * ", "  ", "*     ", "  ", "    * "));
+
+        System.out.println(String.join(" ",
+                " ***  ", "  ", " ***  ", "  ", "*     ", "  ", "****  "));
     }
 }
