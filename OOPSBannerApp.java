@@ -1,19 +1,53 @@
 public class OOPSBannerApp {
+
     public static void main(String[] args) {
 
-        String[] banner = {
-                String.join("", "*","*","*","*","*","*","*"),
-                String.join("", "*"," "," "," "," "," ","*"),
-                String.join("", "*"," ","J","A","V","A"," ","*"),
-                String.join("", "*"," ","O","O","P","S"," ","*"),
-                String.join("", "*"," ","A","P","P"," "," ","*"),
-                String.join("", "*"," "," "," "," "," ","*"),
-                String.join("", "*","*","*","*","*","*","*")
+        String[][] letters = {
+                printO(),
+                printO(),
+                printP(),
+                printS()
         };
 
-        // enhanced for loop
-        for (String line : banner) {
-            System.out.println(line);
+        // print banner row by row
+        for (int row = 0; row < letters[0].length; row++) {
+            for (String[] letter : letters) {
+                System.out.print(letter[row] + "  ");
+            }
+            System.out.println();
         }
+    }
+
+    // Letter O
+    public static String[] printO() {
+        return new String[]{
+                " *** ",
+                "*   *",
+                "*   *",
+                "*   *",
+                " *** "
+        };
+    }
+
+    // Letter P
+    public static String[] printP() {
+        return new String[]{
+                "**** ",
+                "*   *",
+                "**** ",
+                "*    ",
+                "*    "
+        };
+    }
+
+    // Letter S
+    public static String[] printS() {
+        return new String[]{
+                " ****",
+                "*    ",
+                " *** ",
+                "    *",
+                "**** "
+        };
     }
 }
