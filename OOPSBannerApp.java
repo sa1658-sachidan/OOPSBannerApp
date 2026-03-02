@@ -1,53 +1,18 @@
+import java.util.HashMap;
+import java.util.Map;
+
 public class OOPSBannerApp {
 
     public static void main(String[] args) {
 
-        String[][] letters = {
-                printO(),
-                printO(),
-                printP(),
-                printS()
-        };
+        String word = "OOPS";
 
-        // print banner row by row
-        for (int row = 0; row < letters[0].length; row++) {
-            for (String[] letter : letters) {
-                System.out.print(letter[row] + "  ");
+        // print row by row
+        for (int row = 0; row < 5; row++) {
+            for (char ch : word.toCharArray()) {
+                System.out.print(CharacterPattern.getPattern(ch)[row] + "  ");
             }
             System.out.println();
         }
-    }
-
-    // Letter O
-    public static String[] printO() {
-        return new String[]{
-                " *** ",
-                "*   *",
-                "*   *",
-                "*   *",
-                " *** "
-        };
-    }
-
-    // Letter P
-    public static String[] printP() {
-        return new String[]{
-                "**** ",
-                "*   *",
-                "**** ",
-                "*    ",
-                "*    "
-        };
-    }
-
-    // Letter S
-    public static String[] printS() {
-        return new String[]{
-                " ****",
-                "*    ",
-                " *** ",
-                "    *",
-                "**** "
-        };
     }
 }
